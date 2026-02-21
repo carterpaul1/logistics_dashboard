@@ -1,0 +1,501 @@
+ShipmentID,OriginCity,DestinationCity,ShipmentDate,DeliveryDate,Weight_kg,ShippingCost_USD,Status
+SHP0001,East Heather,Lake Davidfort,2025-09-26,2025-09-26,1416.25,4712.18,Delivered
+SHP0002,Joneshaven,Christinamouth,2025-07-12,2025-07-17,834.4,630.9,Delivered
+SHP0003,Griffithstad,Crawfordberg,2025-09-21,2025-09-26,1204.51,2329.53,In-Transit
+SHP0004,Beltranborough,New Jeremyton,2025-06-03,2025-06-10,581.61,2723.93,In-Transit
+SHP0005,Carpenterland,South Jeffreyburgh,2025-05-07,2025-05-07,714.63,3488.2,Delayed
+SHP0006,North Veronica,Wayneside,2025-10-13,2025-10-14,1430.67,4695.25,Delivered
+SHP0007,Saraton,Adamport,2025-07-26,2025-07-27,1328.56,3188.22,Delivered
+SHP0008,Butlerchester,Port Deanna,2026-01-26,2026-01-31,838.95,1430.81,In-Transit
+SHP0009,North Daniel,Port Daniel,2025-09-02,2025-09-09,583.22,4427.29,Delayed
+SHP0010,Carrshire,Mitchellton,2025-05-25,2025-05-29,1782.81,3524.98,Delayed
+SHP0011,Lake William,North Chaseport,2025-08-31,2025-09-03,285.38,2760.01,Delivered
+SHP0012,South Anthonyland,Hillport,2025-10-17,2025-10-22,165.96,4231.91,Delivered
+SHP0013,Port Emilyport,Bennettland,2026-01-20,2026-01-22,1905.32,4891.42,Delivered
+SHP0014,Browntown,Lisabury,2025-05-14,2025-05-16,805.91,4091.27,Delivered
+SHP0015,Millerhaven,Jenniferborough,2025-05-16,2025-05-20,1779.66,909.15,Delivered
+SHP0016,Lake Rebeccaport,Robinsonview,2025-08-15,2025-08-15,1943.04,2525.68,In-Transit
+SHP0017,West Shawnburgh,East Vickiborough,2025-08-22,2025-08-26,736.34,1310.01,Delivered
+SHP0018,Gregoryton,Christianburgh,2025-06-14,2025-06-20,1319.93,2742.71,Delivered
+SHP0019,Longbury,Jameschester,2025-08-20,2025-08-24,840.5,3070.46,Delivered
+SHP0020,New Annafurt,Lake Lisa,2025-11-27,2025-12-01,691.3,3639.39,Delayed
+SHP0021,Lake Arielmouth,New Zoeberg,2025-12-04,2025-12-07,852.17,4271.01,Delivered
+SHP0022,Normanfurt,Scottchester,2025-03-02,2025-03-06,1921.31,3769.52,Delivered
+SHP0023,Oliviaborough,Lake Douglas,2025-03-12,2025-03-13,847.94,2282.94,Delivered
+SHP0024,Tonyberg,Lake Bradleybury,2026-02-09,2026-02-09,1866.56,1408.59,Delivered
+SHP0025,New Dillonport,South Emmahaven,2025-06-20,2025-06-22,1222.31,1985.47,Delivered
+SHP0026,East Derekland,Karenchester,2025-05-02,2025-05-04,1799.38,553.43,Delivered
+SHP0027,Wilcoxhaven,Christophermouth,2026-02-08,2026-02-09,1322.95,1984.8,In-Transit
+SHP0028,Popefort,Douglasborough,2025-09-13,2025-09-18,472.41,1409.28,Delivered
+SHP0029,New Eduardoside,South Debra,2025-10-03,2025-10-09,1249.29,3015.39,Delivered
+SHP0030,Gonzalezstad,Dustinland,2025-08-23,2025-08-29,1093.55,3428.38,Delivered
+SHP0031,Jonathanview,Armstrongberg,2025-07-05,2025-07-09,785.01,95.53,Delayed
+SHP0032,Huntland,Riverafurt,2025-12-17,2025-12-22,1042.57,1052.63,Delivered
+SHP0033,Hessport,East Brandy,2025-05-19,2025-05-24,1734.8,1314.81,Delivered
+SHP0034,East Brianstad,Allisonchester,2025-09-13,2025-09-14,1594.16,4952.29,Delivered
+SHP0035,Kellyberg,Port Ronniebury,2025-07-21,2025-07-24,1689.22,4764.6,Delivered
+SHP0036,Katherineberg,Davidtown,2025-06-24,2025-07-01,161.59,3010.53,Delivered
+SHP0037,Elizabethmouth,West Dawnville,2025-11-21,2025-11-25,702.72,3924.85,Delivered
+SHP0038,Stephanieville,Port Mikechester,2026-01-07,2026-01-14,472.67,163.2,In-Transit
+SHP0039,South Jessicaton,Lake Johnland,2025-12-30,2026-01-02,981.13,2096.36,Delivered
+SHP0040,Lake Sheila,Scottburgh,2025-10-07,2025-10-10,1736.3,2429.96,In-Transit
+SHP0041,North Stephaniefurt,Alecfurt,2025-12-03,2025-12-06,1492.07,2717.32,Delivered
+SHP0042,Jasonmouth,New Alyssa,2026-01-31,2026-02-04,670.82,572.06,Delivered
+SHP0043,East Robin,Petersstad,2025-10-06,2025-10-09,1977.67,570.59,Delivered
+SHP0044,North David,Victorview,2025-07-22,2025-07-23,1624.79,2056.99,In-Transit
+SHP0045,Port Jennifer,Maddenville,2025-10-05,2025-10-11,682.69,1295.07,Delivered
+SHP0046,West Stephanie,Stevensonberg,2025-10-31,2025-11-01,812.4,4006.8,Delayed
+SHP0047,West Elizabethmouth,Port Joseph,2025-07-30,2025-08-05,1788.44,3258.08,Delivered
+SHP0048,New Sarahfurt,Richardsside,2026-01-22,2026-01-27,716.24,1432.04,Delivered
+SHP0049,Blakechester,Port Eugene,2026-02-12,2026-02-17,1136.98,1327.05,In-Transit
+SHP0050,Lake Patriciaberg,Jenniferton,2026-02-08,2026-02-11,1553.1,241.53,Delivered
+SHP0051,Lake Danielshire,Juliaborough,2025-11-22,2025-11-23,925.9,3521.75,Delivered
+SHP0052,Richardview,Sanderschester,2025-03-27,2025-04-01,1822.55,1182.82,Delivered
+SHP0053,Lewisshire,Dennisland,2025-03-10,2025-03-13,650.08,3225.73,Delivered
+SHP0054,Brownside,East Erinmouth,2025-09-01,2025-09-03,1320.39,1324.03,Delivered
+SHP0055,Freemanland,Joyceton,2026-01-08,2026-01-10,480.37,1324.04,Delivered
+SHP0056,Gregoryfurt,East Brandonview,2025-09-04,2025-09-08,1958.94,742.71,Delayed
+SHP0057,Meganport,Boyerfurt,2026-01-21,2026-01-28,432.35,1840.35,Delivered
+SHP0058,South Lindsay,Whiteville,2025-04-23,2025-04-27,292.46,1921.04,Delivered
+SHP0059,East Natashaton,Fletcherburgh,2026-01-11,2026-01-13,1927.08,3347.79,Delivered
+SHP0060,Michellebury,Port Carlmouth,2025-12-29,2026-01-02,225.1,154.38,Delivered
+SHP0061,Frederickland,New Heatherfort,2025-12-23,2025-12-30,1498.82,103.48,In-Transit
+SHP0062,East Laurenstad,Brookeborough,2025-06-03,2025-06-06,1119.02,700.46,Delivered
+SHP0063,West Tina,Angelafurt,2025-05-30,2025-06-03,780.78,1219.21,Delivered
+SHP0064,North Davidmouth,Kingview,2025-03-14,2025-03-17,602.7,2783.34,Delivered
+SHP0065,Jonesstad,Port Lisaton,2025-04-09,2025-04-13,1425.26,2883.53,Delivered
+SHP0066,New Wendy,Michaelside,2025-11-03,2025-11-06,366.45,1069.02,Delayed
+SHP0067,South Brian,Josephmouth,2025-10-29,2025-11-05,1541.15,3884.28,Delivered
+SHP0068,North Williamshire,Lopezmouth,2025-05-12,2025-05-15,801.33,1555.12,Delivered
+SHP0069,New Chelseamouth,Hughesmouth,2025-12-02,2025-12-04,1852.44,4216.0,Delivered
+SHP0070,Jacksonside,Andrewfort,2025-06-29,2025-07-05,891.61,524.99,Delivered
+SHP0071,West Courtney,Barneshaven,2025-03-21,2025-03-27,1470.42,1378.09,Delivered
+SHP0072,New Derekton,Victormouth,2025-07-30,2025-08-01,1452.52,3333.55,Delayed
+SHP0073,North Jonathan,Randyburgh,2025-07-29,2025-08-01,983.28,417.15,Delayed
+SHP0074,Moseston,Stephaniefurt,2025-08-02,2025-08-02,836.4,4400.08,Delivered
+SHP0075,East William,South Matthew,2026-02-20,2026-02-27,1018.52,382.82,In-Transit
+SHP0076,Hughesberg,Port Sherrichester,2026-01-30,2026-02-01,1450.15,2297.58,Delivered
+SHP0077,Joannestad,West Michael,2025-04-01,2025-04-06,695.58,2132.69,Delivered
+SHP0078,Toddberg,Lake Joshuaburgh,2026-02-08,2026-02-13,1069.33,4505.32,In-Transit
+SHP0079,North Sara,New Jessicaview,2025-09-18,2025-09-21,1496.58,4069.18,Delivered
+SHP0080,Port Robert,Carneyfurt,2025-04-16,2025-04-16,1652.71,4292.26,Delivered
+SHP0081,Fieldsbury,Jefferyfort,2025-07-23,2025-07-29,1050.46,4112.38,In-Transit
+SHP0082,Hartfurt,Port Amandaland,2025-06-20,2025-06-22,1927.08,1583.85,Delivered
+SHP0083,West Charles,East Julie,2025-03-22,2025-03-24,505.57,3684.97,Delivered
+SHP0084,South Ericaport,New Harold,2026-02-09,2026-02-09,536.64,672.4,Delayed
+SHP0085,South Amanda,Teresastad,2025-03-27,2025-03-31,1682.91,4396.96,In-Transit
+SHP0086,Hernandezmouth,North Samantha,2025-09-26,2025-09-29,764.74,3665.1,Delivered
+SHP0087,Longburgh,East Michael,2025-12-09,2025-12-15,1520.34,4934.73,Delivered
+SHP0088,South Abigail,Nguyenport,2026-01-06,2026-01-09,1654.51,3910.47,In-Transit
+SHP0089,East Bradymouth,Nicholsland,2025-07-12,2025-07-19,1573.81,2261.69,Delivered
+SHP0090,Joshuahaven,Jenniferborough,2025-07-21,2025-07-28,573.21,3586.61,Delivered
+SHP0091,North Susanside,Port Lydiastad,2025-07-26,2025-07-27,1574.45,2156.99,Delivered
+SHP0092,Port Anthonymouth,Davidchester,2025-08-26,2025-08-27,1890.21,2324.36,In-Transit
+SHP0093,Michaeltown,East Shannon,2025-12-13,2025-12-14,605.58,1143.04,Delayed
+SHP0094,Port Kathleen,West Danielside,2025-07-02,2025-07-03,1736.39,406.03,In-Transit
+SHP0095,Warrenberg,Melindaburgh,2025-02-23,2025-02-23,1776.53,1192.31,Delivered
+SHP0096,West Heatherhaven,Port Robert,2025-12-18,2025-12-21,238.84,4630.03,Delivered
+SHP0097,Sawyerburgh,Lake Sherry,2025-07-14,2025-07-17,123.88,51.17,Delivered
+SHP0098,Ryanburgh,West Stephanie,2025-08-09,2025-08-13,1360.99,498.37,Delivered
+SHP0099,Marksmouth,Williamberg,2025-05-06,2025-05-10,1709.76,3583.68,In-Transit
+SHP0100,Port Juliafort,South Helen,2025-12-07,2025-12-13,697.91,2926.05,Delivered
+SHP0101,Branchchester,New Barbarashire,2025-10-10,2025-10-14,1677.11,2573.34,Delivered
+SHP0102,Robertchester,Richardburgh,2025-05-14,2025-05-19,1384.49,3321.15,Delivered
+SHP0103,New Markton,Harrisburgh,2025-08-30,2025-09-04,491.74,3748.56,Delivered
+SHP0104,West Alison,West Matthewtown,2025-07-07,2025-07-12,161.73,3170.07,In-Transit
+SHP0105,Tranchester,Amandaview,2026-02-07,2026-02-08,1101.33,3093.53,Delayed
+SHP0106,East Joditon,South Kennethmouth,2025-12-04,2025-12-08,1975.27,3822.45,In-Transit
+SHP0107,Juliabury,Port Heather,2025-11-07,2025-11-07,150.64,3270.05,In-Transit
+SHP0108,East Josephland,Port Robertberg,2026-02-08,2026-02-08,254.99,2163.69,In-Transit
+SHP0109,South Diane,New Wandahaven,2025-04-16,2025-04-19,299.43,2290.64,Delivered
+SHP0110,Port Kimberlyfurt,South Anthonyport,2025-04-14,2025-04-16,650.53,1415.52,Delivered
+SHP0111,Morenoview,Carlosberg,2025-09-23,2025-09-26,360.34,2428.5,Delivered
+SHP0112,Pinedamouth,Lake Michele,2025-07-15,2025-07-22,203.46,339.87,Delivered
+SHP0113,Port Crystalside,North Julieton,2025-09-16,2025-09-22,1548.01,2480.79,Delivered
+SHP0114,Allenshire,Perryton,2025-11-01,2025-11-06,690.87,4746.51,Delivered
+SHP0115,Port Matthewburgh,West Shellymouth,2025-04-15,2025-04-22,748.17,4366.92,Delayed
+SHP0116,Chelseaside,Lindashire,2026-02-09,2026-02-13,1251.67,3383.73,Delivered
+SHP0117,Colemanbury,Garciafort,2026-02-19,2026-02-24,1922.29,2519.32,In-Transit
+SHP0118,Paulhaven,Andersonhaven,2025-10-20,2025-10-27,1189.78,3972.38,Delivered
+SHP0119,Port Stephaniefort,Port Maryfort,2025-04-17,2025-04-24,1148.08,2140.08,Delivered
+SHP0120,East Patrickville,Jillianmouth,2025-10-02,2025-10-09,584.98,2987.35,In-Transit
+SHP0121,Ginachester,Lucasburgh,2026-02-03,2026-02-06,967.0,2726.77,In-Transit
+SHP0122,Jenniferchester,Rachelmouth,2025-08-25,2025-08-27,228.69,4899.02,Delivered
+SHP0123,Martintown,Holtborough,2025-07-01,2025-07-05,949.33,1488.26,Delivered
+SHP0124,Smithport,Margaretstad,2026-02-01,2026-02-02,407.78,3633.38,Delivered
+SHP0125,North Jennifer,Davidhaven,2025-09-19,2025-09-26,901.64,1168.48,Delivered
+SHP0126,New Debratown,Jonesborough,2026-01-20,2026-01-23,663.92,4592.18,Delivered
+SHP0127,West Toddstad,South Michelle,2025-09-14,2025-09-20,1578.35,4012.25,Delayed
+SHP0128,West Robert,Jonestown,2025-09-18,2025-09-24,1846.7,3256.4,Delayed
+SHP0129,West Beckyhaven,Kelseymouth,2025-07-05,2025-07-05,1984.65,324.19,In-Transit
+SHP0130,North Kennethshire,Port Brendamouth,2025-12-29,2026-01-04,824.68,2767.04,Delivered
+SHP0131,South Paulville,North Danielton,2025-02-27,2025-02-28,1251.16,4983.71,Delivered
+SHP0132,Port Kevin,West Daniel,2025-03-13,2025-03-13,1886.32,265.36,In-Transit
+SHP0133,Lake Charlesland,South Susanhaven,2026-02-07,2026-02-14,1094.23,3423.13,In-Transit
+SHP0134,Lake Andreamouth,North Michael,2025-11-20,2025-11-21,1652.51,3565.65,Delivered
+SHP0135,Smithchester,Millerland,2025-06-05,2025-06-09,1432.63,1773.2,Delayed
+SHP0136,Jeffreybury,East Eric,2025-11-21,2025-11-27,1416.55,3663.71,Delivered
+SHP0137,Jenniferburgh,Buchananview,2025-07-09,2025-07-15,1791.58,2749.46,Delivered
+SHP0138,New Jenniferfurt,Kristinhaven,2025-07-04,2025-07-04,1324.12,4590.77,Delayed
+SHP0139,North Jordanhaven,Jacksonhaven,2026-02-07,2026-02-13,167.68,2180.87,Delivered
+SHP0140,Michaelview,Tylerfort,2025-06-17,2025-06-17,393.44,2205.07,Delivered
+SHP0141,Rachelfurt,West Edwinberg,2026-02-14,2026-02-15,152.42,4439.98,Delivered
+SHP0142,Port Margaret,Rebeccafurt,2025-05-01,2025-05-08,138.55,1257.99,Delivered
+SHP0143,Johnport,East Shannon,2025-07-08,2025-07-10,945.83,1102.14,Delivered
+SHP0144,Cooperborough,South Joyside,2025-07-05,2025-07-11,1808.67,2031.02,Delivered
+SHP0145,Mariebury,East Nancy,2025-07-28,2025-07-30,768.2,4423.23,Delivered
+SHP0146,North Lindaton,Schultzside,2025-11-04,2025-11-11,118.56,4044.02,Delivered
+SHP0147,New Jessica,West Lindseyborough,2025-04-03,2025-04-08,1813.52,3584.99,In-Transit
+SHP0148,Carterberg,Lake Christopher,2025-06-27,2025-07-01,464.27,1442.08,Delivered
+SHP0149,Victorfort,Port Adrian,2025-09-02,2025-09-02,1846.37,1137.82,Delivered
+SHP0150,Lanceland,New Justinstad,2025-09-20,2025-09-21,128.93,3419.26,Delivered
+SHP0151,South Pamela,New Sarah,2025-10-28,2025-10-28,483.81,2973.94,Delivered
+SHP0152,New Thomas,East Lauren,2025-07-02,2025-07-04,440.97,1418.38,Delivered
+SHP0153,Lake Martinview,Port Terriborough,2026-01-14,2026-01-16,1826.55,981.61,Delivered
+SHP0154,West April,Katelynview,2025-06-05,2025-06-09,1879.29,1421.76,Delivered
+SHP0155,Garciashire,Jacobshire,2025-06-10,2025-06-14,419.97,2251.69,Delivered
+SHP0156,Tylermouth,Sheastad,2025-10-06,2025-10-13,1427.9,4497.3,Delayed
+SHP0157,Briantown,Stuartmouth,2025-04-02,2025-04-04,891.24,3949.37,In-Transit
+SHP0158,North Zacharyberg,Saraport,2025-07-04,2025-07-06,1864.54,167.21,Delivered
+SHP0159,Kennedyport,South Richard,2026-01-05,2026-01-05,567.4,176.7,Delivered
+SHP0160,East Veronica,South Paulville,2025-12-02,2025-12-04,1884.39,2237.7,Delivered
+SHP0161,Mackberg,Adamsburgh,2025-03-28,2025-03-31,201.99,1491.24,Delivered
+SHP0162,Martineztown,Kennethchester,2025-12-22,2025-12-23,1398.49,3114.44,Delayed
+SHP0163,Ebonystad,East Christopherland,2025-04-26,2025-05-02,848.81,4101.48,Delivered
+SHP0164,Markberg,New John,2026-01-29,2026-02-02,972.24,788.95,Delivered
+SHP0165,Laurenside,Christopherton,2025-10-28,2025-10-31,1705.0,199.74,Delayed
+SHP0166,Burgessburgh,West Cameron,2025-11-30,2025-12-03,1058.75,4204.39,Delivered
+SHP0167,Lake Tina,Chavezburgh,2025-07-26,2025-07-26,1930.93,221.91,In-Transit
+SHP0168,Stoneborough,Valentineville,2026-01-10,2026-01-14,390.99,1921.07,Delivered
+SHP0169,East Michele,Allenville,2025-04-21,2025-04-27,1406.84,2909.34,Delivered
+SHP0170,Samuelside,Lake Davidbury,2025-07-05,2025-07-06,1957.09,575.13,Delivered
+SHP0171,Coxville,Zimmermanberg,2025-06-29,2025-06-29,740.48,1695.85,Delivered
+SHP0172,Port Seth,Lake Eduardo,2025-07-18,2025-07-20,985.76,2060.45,Delivered
+SHP0173,East Crystalville,Kevinport,2025-04-27,2025-04-29,1891.0,4127.85,Delivered
+SHP0174,South Timothymouth,Wyattport,2025-08-05,2025-08-11,1514.63,524.91,Delayed
+SHP0175,Frederickton,Johnsonberg,2025-04-02,2025-04-02,629.61,4949.66,In-Transit
+SHP0176,Christopherhaven,Ayalaland,2025-03-09,2025-03-11,1801.23,173.04,In-Transit
+SHP0177,Melissaberg,New John,2025-03-05,2025-03-10,1796.7,2513.79,Delivered
+SHP0178,Port Williamland,South Joseph,2025-12-16,2025-12-20,113.39,4405.74,Delayed
+SHP0179,Turnerberg,North Linda,2025-03-20,2025-03-21,1050.0,632.17,Delivered
+SHP0180,New Erikmouth,North Elizabeth,2025-03-20,2025-03-22,1834.26,303.33,In-Transit
+SHP0181,North Joseph,Jonesfort,2025-09-12,2025-09-19,1744.69,3322.51,Delivered
+SHP0182,West Catherineburgh,Yorkfurt,2025-03-18,2025-03-23,544.52,4959.08,Delayed
+SHP0183,Lake Andrewburgh,Stephanieborough,2025-02-23,2025-02-24,1929.08,2331.15,Delivered
+SHP0184,Gonzalesfurt,South George,2025-09-13,2025-09-17,144.43,2001.77,In-Transit
+SHP0185,Haileyhaven,East Normanhaven,2025-09-13,2025-09-15,646.76,741.12,Delivered
+SHP0186,New Hollyview,Katherineton,2025-07-08,2025-07-15,1576.22,3037.32,Delayed
+SHP0187,Bryantmouth,Sheilatown,2025-02-26,2025-03-02,1387.09,646.99,Delivered
+SHP0188,Charlesborough,Joneston,2025-03-01,2025-03-06,1428.0,3445.47,Delivered
+SHP0189,West Tammy,North Lisaberg,2026-01-12,2026-01-13,838.29,2229.71,Delivered
+SHP0190,Andrewport,Lake Jon,2025-12-22,2025-12-23,1054.45,2755.61,In-Transit
+SHP0191,Kennedyberg,Millerview,2025-03-31,2025-04-06,1992.6,1566.06,In-Transit
+SHP0192,Courtneyborough,Scottberg,2025-09-21,2025-09-26,300.99,3994.79,Delivered
+SHP0193,East Tamaratown,Lauraberg,2025-10-30,2025-11-03,1326.93,2201.42,In-Transit
+SHP0194,Adamsshire,Port Brandon,2025-08-13,2025-08-16,845.66,3035.14,Delivered
+SHP0195,West Allison,Brownport,2025-05-03,2025-05-07,805.69,4842.65,Delivered
+SHP0196,Kellystad,Carterport,2026-01-23,2026-01-30,1599.03,4635.04,Delivered
+SHP0197,Anthonyshire,Jessicatown,2025-03-19,2025-03-26,1847.13,2756.09,Delivered
+SHP0198,Sosaberg,Lake Donaldland,2026-02-01,2026-02-08,288.48,1006.78,In-Transit
+SHP0199,Leestad,Burgessport,2025-10-19,2025-10-20,1774.65,3941.22,In-Transit
+SHP0200,Mitchellton,East Shawnport,2025-11-15,2025-11-22,1848.88,2752.86,Delivered
+SHP0201,Cruzside,South Raven,2025-05-19,2025-05-25,432.69,1408.48,In-Transit
+SHP0202,New Deannastad,South Natalieville,2025-04-12,2025-04-12,681.59,2328.54,Delayed
+SHP0203,Danielshire,New Sharonborough,2025-12-17,2025-12-18,364.96,1709.85,Delivered
+SHP0204,Willieburgh,Annabury,2025-10-30,2025-10-30,1999.11,1173.64,In-Transit
+SHP0205,Cainside,Jeffreymouth,2025-10-01,2025-10-05,451.38,1783.83,Delivered
+SHP0206,South Davidmouth,South Emilyberg,2025-07-15,2025-07-22,1642.18,3703.5,Delivered
+SHP0207,East Debra,New Timothy,2025-10-10,2025-10-10,1513.89,548.72,Delivered
+SHP0208,Haneychester,Michelleshire,2025-11-24,2025-11-29,533.97,3241.74,In-Transit
+SHP0209,Meganbury,Conradton,2026-01-15,2026-01-18,992.23,3933.27,Delivered
+SHP0210,East Matthew,Crystalborough,2025-04-16,2025-04-20,1425.84,2225.25,Delivered
+SHP0211,Janetbury,Cassidychester,2025-12-08,2025-12-10,521.45,3165.07,In-Transit
+SHP0212,Fowlermouth,North Davidville,2025-08-10,2025-08-17,551.64,2070.48,Delivered
+SHP0213,Alexandrafort,Port Brandon,2025-08-12,2025-08-18,593.8,274.2,Delivered
+SHP0214,North Nicholas,East Phillipview,2026-02-16,2026-02-17,1667.38,1590.6,Delivered
+SHP0215,Adamsmouth,New Benjamin,2025-12-17,2025-12-17,1727.64,1215.49,Delivered
+SHP0216,Alejandramouth,Lake Jeanette,2025-06-04,2025-06-11,997.45,4667.42,Delivered
+SHP0217,North Joseph,New Richard,2025-07-20,2025-07-20,1649.68,482.59,Delivered
+SHP0218,Martintown,East Joannebury,2025-04-17,2025-04-24,1461.64,914.64,Delivered
+SHP0219,South Kennethfurt,West Miguel,2026-02-10,2026-02-12,967.67,169.82,In-Transit
+SHP0220,Martinezmouth,Port Rachel,2025-04-11,2025-04-11,883.98,2774.05,Delivered
+SHP0221,Lake Marcusview,Port Alyssaberg,2025-08-15,2025-08-22,956.44,4008.86,Delivered
+SHP0222,East Tammy,Amandaton,2026-01-15,2026-01-19,208.17,1533.18,Delivered
+SHP0223,Port Amber,Bookerside,2025-12-25,2025-12-29,632.69,3006.94,Delivered
+SHP0224,Smithview,Kellyborough,2025-03-30,2025-04-04,219.38,3975.59,Delivered
+SHP0225,South Pennyborough,Denisebury,2025-09-21,2025-09-26,573.76,3147.29,Delivered
+SHP0226,New Brandonhaven,Lake Calebport,2025-09-20,2025-09-26,1986.44,4827.19,Delivered
+SHP0227,Taylorberg,New Georgeberg,2025-08-17,2025-08-21,236.51,3534.95,Delivered
+SHP0228,Markfort,Rachelchester,2025-08-15,2025-08-22,178.79,1095.64,Delivered
+SHP0229,Franceshaven,Carolinechester,2025-05-19,2025-05-24,688.02,4762.24,In-Transit
+SHP0230,Carpenterburgh,Port Kayla,2026-02-13,2026-02-17,154.8,1894.55,Delivered
+SHP0231,Lake Jamesburgh,West Michelle,2025-09-11,2025-09-14,1654.61,839.06,Delivered
+SHP0232,Paulaburgh,West Kylehaven,2025-05-08,2025-05-10,685.19,2288.45,Delivered
+SHP0233,Lisaburgh,North Gail,2026-01-25,2026-01-26,137.52,4244.29,In-Transit
+SHP0234,Danielborough,Jameschester,2025-04-05,2025-04-08,818.64,1899.96,In-Transit
+SHP0235,South Sydneyburgh,Port Patriciamouth,2025-11-16,2025-11-17,1050.09,4982.76,Delivered
+SHP0236,Shawnaland,Lake Crystal,2025-05-19,2025-05-25,1927.37,3251.78,Delivered
+SHP0237,North Meagan,North Teresaberg,2025-10-14,2025-10-20,1499.8,3767.08,Delivered
+SHP0238,New Michael,South Stevenmouth,2025-10-30,2025-10-31,1344.4,1024.74,Delivered
+SHP0239,Mcfarlandbury,South Rhondaport,2025-12-10,2025-12-14,275.51,147.65,Delivered
+SHP0240,Port Ashley,Lake Monica,2025-12-16,2025-12-17,944.61,1326.67,Delivered
+SHP0241,New Alyssaborough,South Jessica,2025-12-11,2025-12-18,1496.15,776.17,Delivered
+SHP0242,Port Stephenshire,Port Markview,2025-06-03,2025-06-08,1936.59,4711.72,Delivered
+SHP0243,Brooksstad,North Charles,2025-06-24,2025-06-25,887.57,1317.53,In-Transit
+SHP0244,Masonbury,East Doris,2025-02-28,2025-03-01,918.62,69.1,In-Transit
+SHP0245,West Jessica,Pennychester,2025-04-09,2025-04-10,1052.34,587.98,Delivered
+SHP0246,Josephberg,Morrowton,2025-03-23,2025-03-27,959.35,4123.44,Delayed
+SHP0247,Wesleyport,Port Matthew,2026-02-07,2026-02-08,362.71,1549.31,Delivered
+SHP0248,Andreachester,Cynthiaside,2025-11-14,2025-11-20,490.57,3616.03,In-Transit
+SHP0249,Katherinetown,Port Yvonnebury,2025-07-29,2025-08-05,1902.33,2841.29,Delivered
+SHP0250,Ashleyland,Port Dakotaton,2025-06-27,2025-07-03,222.57,1892.06,Delivered
+SHP0251,West Anthonyville,Jeffersonchester,2025-10-27,2025-11-02,1963.93,4821.54,Delivered
+SHP0252,West Jenniferstad,New Cynthialand,2025-09-24,2025-09-28,594.77,4057.84,Delivered
+SHP0253,New Dustinmouth,West Luisland,2025-08-11,2025-08-18,554.67,2763.26,Delivered
+SHP0254,Lawrencefurt,New Eduardo,2025-03-06,2025-03-12,1603.8,308.47,Delivered
+SHP0255,Jacksonbury,North Heatherport,2025-05-31,2025-06-03,1567.84,1537.61,Delivered
+SHP0256,South Stephanie,Port Susanton,2026-02-07,2026-02-13,168.63,2639.3,Delivered
+SHP0257,Moralesstad,Lake Robertchester,2025-10-28,2025-11-04,1267.13,3847.11,Delivered
+SHP0258,South Dominiqueport,Gregoryburgh,2025-08-20,2025-08-23,1525.95,3066.47,In-Transit
+SHP0259,South Robinland,Jeanview,2026-01-15,2026-01-22,1224.22,2828.42,In-Transit
+SHP0260,Floresville,Davidmouth,2026-01-13,2026-01-20,1682.33,2531.7,In-Transit
+SHP0261,Lake Stephanie,Cainbury,2025-09-24,2025-09-29,519.48,2606.94,Delivered
+SHP0262,Brendanfurt,Haneybury,2025-11-11,2025-11-15,1570.64,833.68,Delivered
+SHP0263,Lopezmouth,Debrashire,2025-12-29,2025-12-30,924.62,3626.96,Delivered
+SHP0264,West Kennethbury,Perryport,2025-08-01,2025-08-08,1070.3,3942.01,Delivered
+SHP0265,Port Michellemouth,West Terri,2025-06-05,2025-06-08,763.44,1310.16,Delivered
+SHP0266,Samanthashire,Adamtown,2025-12-10,2025-12-13,165.02,4447.04,Delivered
+SHP0267,Jenniferburgh,Josephfurt,2025-11-03,2025-11-03,1097.56,4880.28,In-Transit
+SHP0268,East Anthony,New Kevin,2025-06-22,2025-06-29,904.52,4317.08,Delivered
+SHP0269,Adrianmouth,Sandersfort,2026-02-19,2026-02-23,883.62,2115.01,Delayed
+SHP0270,Lake Dylanburgh,Johnsonchester,2025-11-07,2025-11-12,1459.09,591.0,In-Transit
+SHP0271,Port Laura,Thomasland,2025-08-24,2025-08-31,868.1,4380.25,Delivered
+SHP0272,Jamesshire,Ericburgh,2025-05-01,2025-05-04,437.58,3378.02,Delivered
+SHP0273,South Stephanie,Lake Jessicabury,2025-11-14,2025-11-19,1608.74,4318.2,In-Transit
+SHP0274,South Samantha,North Christinefort,2025-10-24,2025-10-24,867.43,2830.37,Delayed
+SHP0275,Forbesshire,East Jorge,2025-10-27,2025-11-01,737.07,3076.6,Delivered
+SHP0276,Melindaton,South Anthonychester,2025-07-25,2025-07-31,1392.06,3117.5,Delivered
+SHP0277,Hunterbury,Kristenland,2025-07-02,2025-07-08,1487.47,347.85,In-Transit
+SHP0278,Thomasmouth,North Scottmouth,2025-07-29,2025-07-30,1436.3,1508.6,Delivered
+SHP0279,South Dennisfort,Christopherberg,2025-06-20,2025-06-24,1420.98,2264.89,Delivered
+SHP0280,East Nathanfort,Stanleyhaven,2025-10-14,2025-10-18,515.84,364.38,In-Transit
+SHP0281,Lake Tyler,Port Kyleview,2025-09-03,2025-09-05,1478.07,2063.34,Delivered
+SHP0282,New Jacobborough,Virginiashire,2026-01-31,2026-02-06,1298.4,3617.71,Delivered
+SHP0283,West Jessica,Kimchester,2026-01-22,2026-01-28,100.6,3472.09,Delivered
+SHP0284,Thomasbury,East Kristinafort,2025-07-19,2025-07-20,929.06,1041.72,Delivered
+SHP0285,Nancyland,South Henryshire,2026-01-13,2026-01-16,336.43,1394.72,In-Transit
+SHP0286,Lake Brandonhaven,Port Michaelberg,2025-11-18,2025-11-24,745.48,4226.75,In-Transit
+SHP0287,East Richardhaven,South Jeremy,2025-07-04,2025-07-11,1920.06,2150.95,Delivered
+SHP0288,Williamsburgh,Lindseychester,2025-09-25,2025-09-25,714.46,2263.89,Delayed
+SHP0289,South Joshua,Armstrongmouth,2025-08-05,2025-08-08,1518.23,4116.14,In-Transit
+SHP0290,East Randy,Port Marcus,2025-12-28,2026-01-04,1409.84,1169.59,Delivered
+SHP0291,Anaport,Brownfort,2025-07-24,2025-07-30,873.44,828.37,Delivered
+SHP0292,Marymouth,Bondstad,2025-09-13,2025-09-18,1257.39,1122.14,Delivered
+SHP0293,Mcclureborough,Rogerstown,2025-05-20,2025-05-24,115.21,1586.75,In-Transit
+SHP0294,Robersonstad,New Jennifermouth,2025-05-26,2025-05-27,1884.5,4356.66,Delivered
+SHP0295,New Maxwellview,Mejiaberg,2025-06-16,2025-06-19,1464.48,4460.22,Delivered
+SHP0296,Brownland,Clayborough,2025-04-20,2025-04-23,1389.52,2013.43,Delivered
+SHP0297,Murillobury,East Stephanieport,2025-11-09,2025-11-15,1061.44,4358.65,Delivered
+SHP0298,Lake Krista,New Lisa,2025-08-17,2025-08-20,875.74,2049.66,Delivered
+SHP0299,Port Jenniferfort,Lake Nicholasberg,2025-06-05,2025-06-11,1405.82,976.75,Delivered
+SHP0300,Lake Allen,Virginiaville,2025-03-16,2025-03-18,478.18,3544.35,Delivered
+SHP0301,Richardchester,Kennedytown,2025-06-07,2025-06-10,216.95,1256.88,In-Transit
+SHP0302,Leeside,Patriciamouth,2025-10-08,2025-10-11,334.94,3738.46,In-Transit
+SHP0303,New Debbie,Port Jessica,2025-03-26,2025-03-28,1936.12,4705.03,Delivered
+SHP0304,Jacksonhaven,Pamelaville,2025-11-02,2025-11-06,1068.0,2269.96,Delivered
+SHP0305,Lake Sierraview,South Christinehaven,2025-07-08,2025-07-13,913.16,4830.2,Delayed
+SHP0306,North Yolanda,North Madison,2026-02-07,2026-02-08,992.71,379.76,Delivered
+SHP0307,Washingtonville,North Ginaborough,2025-08-06,2025-08-10,1806.96,4529.75,Delivered
+SHP0308,Simpsonport,Westmouth,2025-12-05,2025-12-09,372.4,3639.29,In-Transit
+SHP0309,North Angela,Lake Tracyhaven,2025-10-17,2025-10-22,916.06,3462.11,Delayed
+SHP0310,Lake Jimmymouth,Waterschester,2025-09-23,2025-09-25,1739.35,4104.95,In-Transit
+SHP0311,New Jeromeview,Fosterfurt,2025-04-29,2025-04-29,1515.55,654.04,Delivered
+SHP0312,Deniseland,Hollystad,2025-05-03,2025-05-10,124.35,1055.67,Delivered
+SHP0313,East Mckenzie,South Stevenfort,2025-05-07,2025-05-07,1575.82,614.86,Delivered
+SHP0314,Port Kaylahaven,Autumnbury,2026-02-07,2026-02-08,914.71,558.99,Delivered
+SHP0315,North Evanmouth,Lake John,2025-07-17,2025-07-24,565.54,1237.89,Delivered
+SHP0316,West Stacy,Morganfort,2025-11-16,2025-11-21,623.94,4363.28,Delivered
+SHP0317,East Matthewland,Hodgesmouth,2025-07-27,2025-07-29,386.81,2309.28,Delivered
+SHP0318,Lake Jodi,Dustinfort,2025-12-16,2025-12-20,562.48,3422.18,Delivered
+SHP0319,Hernandezfurt,Jamesland,2025-07-31,2025-08-04,620.68,677.16,Delivered
+SHP0320,Huntmouth,Jeffreyberg,2025-10-02,2025-10-09,1185.05,1847.37,Delivered
+SHP0321,West Heather,West Aaron,2025-11-19,2025-11-22,620.84,1347.46,In-Transit
+SHP0322,Danielland,Sarashire,2025-06-10,2025-06-11,1429.28,993.04,Delivered
+SHP0323,West Stevenmouth,North Ronald,2026-02-14,2026-02-15,943.47,2395.25,Delivered
+SHP0324,Jessicaburgh,New Spencer,2026-01-15,2026-01-17,1928.82,2057.17,Delayed
+SHP0325,Houstonton,Hendersonside,2025-05-28,2025-05-31,1428.26,352.42,Delivered
+SHP0326,North Sharon,Copelandburgh,2025-08-22,2025-08-24,413.23,4161.7,In-Transit
+SHP0327,Lake Jeffrey,Tanyaton,2025-09-11,2025-09-11,611.03,620.47,Delivered
+SHP0328,Jaymouth,Sarahmouth,2025-04-25,2025-05-01,251.66,3567.58,Delivered
+SHP0329,Stephaniechester,Alexandrafort,2025-11-01,2025-11-08,1644.2,1804.66,In-Transit
+SHP0330,East Rebeccafort,Stanleyview,2025-08-31,2025-09-06,1732.02,1375.69,In-Transit
+SHP0331,New Calvin,South Johnfort,2025-06-22,2025-06-28,1645.67,764.77,Delivered
+SHP0332,Port Juanfurt,Martinezton,2026-01-28,2026-02-03,1926.64,2991.41,Delivered
+SHP0333,West Edgartown,Andersonport,2025-06-01,2025-06-05,418.76,3368.27,Delivered
+SHP0334,South Lydiaside,Brittanyland,2025-08-02,2025-08-09,1131.54,3873.49,Delivered
+SHP0335,East Andrew,West Anthony,2025-11-01,2025-11-07,1931.61,4470.11,Delivered
+SHP0336,Portertown,Lake Christopherberg,2025-12-12,2025-12-13,584.21,2903.98,Delivered
+SHP0337,South Dawn,West Henry,2025-04-18,2025-04-21,1154.29,1456.24,Delivered
+SHP0338,North Hannahview,Campbellside,2025-05-22,2025-05-23,1049.14,1866.04,Delivered
+SHP0339,New Richard,Brucechester,2025-10-11,2025-10-17,739.98,924.05,Delayed
+SHP0340,Gregoryborough,Brooksstad,2025-05-07,2025-05-13,1302.2,2500.12,In-Transit
+SHP0341,Hallfurt,Rodriguezfort,2025-08-09,2025-08-15,420.84,3667.84,Delayed
+SHP0342,East Anthony,Lake Shannon,2025-05-15,2025-05-16,1764.45,3979.7,Delivered
+SHP0343,East Austinberg,Halefurt,2026-01-31,2026-02-05,1706.02,1948.7,Delivered
+SHP0344,North Carriestad,Lanehaven,2025-03-25,2025-03-27,1318.84,85.94,Delivered
+SHP0345,East Kellymouth,Chelseaton,2025-07-05,2025-07-12,1185.86,4840.8,Delayed
+SHP0346,East Danielbury,Kevinland,2026-02-11,2026-02-17,1617.39,2729.18,Delivered
+SHP0347,Ryanhaven,Nealhaven,2025-02-22,2025-02-25,516.82,3945.23,Delivered
+SHP0348,Melissatown,Paultown,2025-10-19,2025-10-26,1484.85,1093.66,Delivered
+SHP0349,Port Anne,Morganview,2025-12-15,2025-12-18,1511.8,783.74,Delivered
+SHP0350,Williamland,West Brenda,2025-07-05,2025-07-08,1989.05,2952.12,Delivered
+SHP0351,New Aaron,East Laurafurt,2025-10-01,2025-10-05,492.31,4437.48,In-Transit
+SHP0352,South Melissaborough,Veronicaburgh,2025-12-31,2026-01-06,1501.3,4596.61,Delivered
+SHP0353,East Matthew,West Keithmouth,2025-05-29,2025-06-05,619.66,2422.89,Delayed
+SHP0354,Port Vanessa,Port Anthonyhaven,2025-04-28,2025-04-30,1949.88,709.86,Delivered
+SHP0355,Sharonland,Stevenborough,2025-04-16,2025-04-19,455.52,2556.38,Delivered
+SHP0356,Amandafort,Lisamouth,2025-08-12,2025-08-17,689.72,4503.22,Delivered
+SHP0357,North Lindatown,Thomasland,2025-04-20,2025-04-26,266.18,2172.82,Delivered
+SHP0358,East Katelynton,East Dawnville,2025-04-04,2025-04-09,1701.13,1563.02,Delivered
+SHP0359,Lake Danielle,Port Timothymouth,2025-10-21,2025-10-23,1688.93,4842.7,In-Transit
+SHP0360,South Jesseburgh,Carlsontown,2025-02-28,2025-03-02,1713.46,124.02,Delivered
+SHP0361,Christopherstad,New Joshuaberg,2025-06-02,2025-06-04,683.5,2628.91,Delivered
+SHP0362,Port Angela,East Amyview,2025-04-15,2025-04-21,1590.97,546.96,In-Transit
+SHP0363,New Micheleview,Port Erica,2025-09-19,2025-09-21,1146.68,2795.08,In-Transit
+SHP0364,Lake Jeremystad,Alexanderhaven,2025-02-25,2025-02-26,1511.93,1905.43,Delivered
+SHP0365,Mclaughlinview,Port James,2025-04-19,2025-04-23,1192.1,1095.58,Delivered
+SHP0366,East Tracyside,New Jared,2025-07-18,2025-07-21,941.63,3957.56,Delivered
+SHP0367,Kaylashire,Danielchester,2025-09-28,2025-10-02,735.15,2022.41,Delivered
+SHP0368,Henryville,Michelleside,2026-01-19,2026-01-20,1666.51,1010.0,In-Transit
+SHP0369,Smithside,North Melanieton,2025-07-28,2025-08-02,647.14,3913.52,Delivered
+SHP0370,Leonhaven,Ethanview,2025-09-03,2025-09-04,753.9,1867.1,In-Transit
+SHP0371,Kristinamouth,New Timothy,2025-08-08,2025-08-08,293.04,4536.3,Delivered
+SHP0372,East Denniston,South Davidport,2025-05-12,2025-05-12,1659.4,1663.51,Delayed
+SHP0373,Richardton,Davenportburgh,2025-11-20,2025-11-23,1967.35,4892.31,In-Transit
+SHP0374,Hoodmouth,Kington,2026-01-24,2026-01-27,1736.1,233.0,Delivered
+SHP0375,Nathanview,West Debbieville,2026-02-18,2026-02-21,635.32,746.13,Delivered
+SHP0376,Port Davidberg,Clintonmouth,2026-01-16,2026-01-19,916.73,3130.34,Delivered
+SHP0377,East Larry,Phillipston,2025-08-19,2025-08-21,1858.24,2913.01,Delivered
+SHP0378,Lake Gregory,South Michellemouth,2025-05-09,2025-05-14,393.04,1641.77,In-Transit
+SHP0379,Myersfort,South Malik,2025-04-09,2025-04-16,1903.17,4004.25,Delivered
+SHP0380,Aaronbury,Stevenmouth,2025-07-08,2025-07-15,1380.39,4498.96,Delivered
+SHP0381,Kellyberg,East Jonathan,2025-12-21,2025-12-26,275.42,4552.01,Delayed
+SHP0382,New Matthewshire,Pamelamouth,2025-10-04,2025-10-07,1870.7,4839.09,Delivered
+SHP0383,Meadowsport,West Daniel,2025-06-18,2025-06-18,521.18,4147.87,Delivered
+SHP0384,Port Jefferyfurt,Yoderport,2025-12-24,2025-12-31,1047.1,2314.58,Delivered
+SHP0385,South Craig,North Malloryfort,2025-04-13,2025-04-17,693.62,2890.65,Delivered
+SHP0386,North Thomasland,Greenview,2025-11-24,2025-11-28,844.68,3209.72,In-Transit
+SHP0387,South Leeborough,Curryton,2026-01-03,2026-01-04,1047.45,4737.77,Delivered
+SHP0388,Kellybury,Martinezbury,2026-01-11,2026-01-18,331.62,2403.91,In-Transit
+SHP0389,New Ashleyshire,South Connie,2025-09-29,2025-10-03,1148.38,2533.76,Delivered
+SHP0390,Rubioton,North Susanbury,2025-03-28,2025-03-28,1901.28,2218.52,Delivered
+SHP0391,North Barbaramouth,Alvarezfurt,2025-12-23,2025-12-28,1897.09,1057.92,Delivered
+SHP0392,Amyport,Port Kristie,2025-02-26,2025-03-01,1305.36,3915.07,Delivered
+SHP0393,Harrellburgh,Castillofort,2025-07-22,2025-07-24,1108.71,363.43,Delivered
+SHP0394,Angelaburgh,Chelseachester,2025-03-16,2025-03-21,560.93,1872.79,Delivered
+SHP0395,South Tiffanystad,West Ashley,2025-11-18,2025-11-20,278.12,3093.63,Delivered
+SHP0396,Longfurt,Lake Jeffreyville,2025-11-16,2025-11-22,932.53,1380.55,Delayed
+SHP0397,New James,New Deborah,2025-05-16,2025-05-20,1798.21,518.97,Delivered
+SHP0398,New Alecville,North Joshua,2025-07-10,2025-07-16,1646.01,1359.33,Delivered
+SHP0399,North Adamchester,Katherinemouth,2025-10-22,2025-10-26,945.6,924.09,Delivered
+SHP0400,Port Kristi,Rebeccafort,2025-07-08,2025-07-14,1307.83,2245.76,In-Transit
+SHP0401,Lopezberg,New April,2025-11-15,2025-11-19,1158.85,733.11,In-Transit
+SHP0402,East Corey,West Dianefurt,2026-01-24,2026-01-24,1654.86,2235.54,Delivered
+SHP0403,East Jonathonmouth,Bowersfurt,2025-05-24,2025-05-29,1183.73,1881.38,Delivered
+SHP0404,Natalieport,East Nicole,2025-10-02,2025-10-04,240.22,3070.0,Delivered
+SHP0405,Austinchester,Shawnmouth,2025-06-10,2025-06-12,280.12,3795.18,Delivered
+SHP0406,Barkerport,Turnerport,2025-06-30,2025-06-30,1261.84,4964.23,Delivered
+SHP0407,Dunnmouth,Blairview,2025-10-04,2025-10-07,366.1,4138.0,Delivered
+SHP0408,Lake Ashley,North Rebeccahaven,2025-10-20,2025-10-26,1641.75,3943.16,Delivered
+SHP0409,West Jillbury,Rothhaven,2025-03-15,2025-03-22,1817.5,3045.51,Delivered
+SHP0410,North Rebekahchester,Lake Suzannemouth,2025-06-05,2025-06-07,794.93,1217.58,Delivered
+SHP0411,Port Kimberly,North Marioborough,2025-07-14,2025-07-19,1573.56,3699.98,Delayed
+SHP0412,East Lisaberg,Jonesmouth,2025-09-13,2025-09-15,1978.24,465.55,Delivered
+SHP0413,Calhounstad,Johntown,2026-02-12,2026-02-16,1676.97,493.12,Delivered
+SHP0414,Port Alicechester,Martinstad,2026-02-18,2026-02-25,1620.55,106.87,Delivered
+SHP0415,Ambertown,Desireeburgh,2025-04-19,2025-04-23,592.84,2924.85,Delivered
+SHP0416,West Keithhaven,New Claire,2025-05-28,2025-05-30,1084.29,4992.51,Delivered
+SHP0417,Gregorytown,Port John,2025-06-10,2025-06-13,551.76,698.0,Delivered
+SHP0418,North Danielleland,North Evan,2025-08-14,2025-08-16,700.89,2197.34,In-Transit
+SHP0419,Bellton,Collinland,2025-10-24,2025-10-27,1216.21,1378.35,Delivered
+SHP0420,North Melissa,New Sandra,2026-02-06,2026-02-13,1198.86,3204.95,Delivered
+SHP0421,West Ernestview,Haroldborough,2025-07-08,2025-07-13,365.61,3550.53,Delivered
+SHP0422,Port Ashley,West Colin,2025-08-14,2025-08-21,190.35,133.98,Delivered
+SHP0423,Port Brooke,Davidborough,2025-07-09,2025-07-12,1760.62,963.8,Delivered
+SHP0424,Rosalesfort,New Natalieborough,2025-09-02,2025-09-03,1752.0,4037.82,Delivered
+SHP0425,West Veronicaborough,Isabelville,2025-11-04,2025-11-10,1499.35,4351.31,In-Transit
+SHP0426,South Marystad,Port Kathryn,2025-06-10,2025-06-12,1175.0,437.35,Delivered
+SHP0427,Isabellaberg,Priceport,2025-12-19,2025-12-20,1320.5,727.25,Delivered
+SHP0428,Davidsonberg,Joneston,2026-01-18,2026-01-24,1744.25,4199.83,Delivered
+SHP0429,Pennyville,Port Donaldside,2025-07-12,2025-07-12,423.38,3158.85,Delivered
+SHP0430,Port Michaelhaven,Port Rachelburgh,2025-09-07,2025-09-12,378.92,1392.02,Delivered
+SHP0431,New Haley,East John,2025-10-06,2025-10-07,421.79,2807.78,In-Transit
+SHP0432,Coleshire,West Susanmouth,2025-08-02,2025-08-08,1791.57,2917.43,Delivered
+SHP0433,Jonesbury,Carterhaven,2025-08-20,2025-08-22,530.22,362.21,Delivered
+SHP0434,Harrisonborough,East William,2025-02-22,2025-02-25,1535.12,1747.33,Delivered
+SHP0435,Caitlinville,Christopherville,2025-12-05,2025-12-11,272.44,509.33,Delivered
+SHP0436,New Ashleyfort,West Isaac,2025-04-24,2025-04-27,280.3,2825.36,In-Transit
+SHP0437,Martinfort,North Marychester,2025-05-24,2025-05-25,283.6,2553.17,Delivered
+SHP0438,East Brittneyshire,Jeffreyland,2025-07-26,2025-07-30,1301.66,2497.71,Delivered
+SHP0439,South Lisa,Shawnstad,2025-04-02,2025-04-02,1393.02,1892.38,Delayed
+SHP0440,South Danielle,South Jamesstad,2025-06-26,2025-07-03,1126.43,4474.98,Delivered
+SHP0441,Marioville,Robertfurt,2026-02-13,2026-02-14,514.14,4149.68,Delivered
+SHP0442,Brandytown,Eatonview,2026-01-03,2026-01-10,1420.2,3732.85,Delivered
+SHP0443,Christopherbury,North Christian,2025-03-05,2025-03-10,1420.31,877.66,Delivered
+SHP0444,West Rachelhaven,Tyronefurt,2025-12-21,2025-12-24,920.13,1601.89,Delivered
+SHP0445,West Jenniferburgh,Holmesport,2025-05-10,2025-05-16,636.74,373.57,Delayed
+SHP0446,Frederickfurt,North Tyler,2025-05-24,2025-05-28,989.99,85.79,In-Transit
+SHP0447,Christinamouth,Smithfurt,2026-02-18,2026-02-21,1939.02,2848.27,In-Transit
+SHP0448,Lake Christopher,New Elizabeth,2025-06-26,2025-06-29,806.98,2247.81,Delivered
+SHP0449,Wilsonshire,East Jamesville,2025-07-27,2025-07-31,605.08,3801.37,Delivered
+SHP0450,Lewisfurt,South Alejandroport,2025-10-06,2025-10-11,1963.52,3132.28,In-Transit
+SHP0451,Nicolefort,Port Laura,2025-05-19,2025-05-20,1298.75,692.15,Delayed
+SHP0452,North Brendastad,Jensenstad,2025-06-22,2025-06-24,1397.8,3834.88,Delayed
+SHP0453,Hoodton,Port Leslie,2025-12-01,2025-12-06,1294.81,2936.35,Delivered
+SHP0454,Port Jenniferland,New Johnhaven,2025-04-25,2025-04-30,1203.06,3285.07,Delivered
+SHP0455,Tinaville,Paulahaven,2025-05-29,2025-05-30,1835.88,375.67,In-Transit
+SHP0456,Port Jameshaven,South James,2025-12-09,2025-12-11,1539.79,2141.01,Delayed
+SHP0457,East Glenchester,New Anthony,2026-02-11,2026-02-15,1843.38,2289.11,Delivered
+SHP0458,Turnermouth,Brownberg,2026-01-28,2026-01-28,1620.43,2679.51,In-Transit
+SHP0459,Joshuachester,Mooreport,2025-05-06,2025-05-07,103.52,4906.66,Delivered
+SHP0460,North Andrewchester,North Travisborough,2025-11-16,2025-11-17,893.52,2151.25,Delivered
+SHP0461,Lake Lindsey,West Marytown,2025-11-01,2025-11-05,981.42,1768.54,Delivered
+SHP0462,Staceyville,New Rebeccaville,2026-01-24,2026-01-26,900.34,653.1,In-Transit
+SHP0463,Lake Mark,South Davidton,2025-08-11,2025-08-13,761.53,2917.63,Delivered
+SHP0464,New Jamesfort,Brandonshire,2025-11-09,2025-11-13,116.87,2700.26,Delivered
+SHP0465,Klineberg,Veronicafort,2025-12-14,2025-12-17,357.23,3840.86,Delivered
+SHP0466,Perkinsside,South Diana,2025-06-29,2025-07-02,1635.57,256.3,Delivered
+SHP0467,Harrisborough,South Judytown,2025-02-27,2025-02-28,1543.23,4949.16,Delivered
+SHP0468,East Ginamouth,Ayalabury,2025-06-10,2025-06-15,1498.2,4770.59,Delivered
+SHP0469,Port Sherryland,Hunterfurt,2026-01-29,2026-02-02,762.1,1129.92,Delivered
+SHP0470,North Danielberg,West Amy,2025-09-07,2025-09-11,1857.04,1635.01,Delayed
+SHP0471,South Samantha,North Shelly,2025-08-06,2025-08-06,1734.57,1659.96,Delivered
+SHP0472,East Chad,Amandahaven,2025-11-12,2025-11-12,703.94,609.37,Delivered
+SHP0473,East Derekfort,Danielport,2025-11-14,2025-11-21,519.29,1529.41,In-Transit
+SHP0474,Richardside,Lake Ronald,2025-10-27,2025-10-28,1178.27,1555.65,Delivered
+SHP0475,Jonesstad,East Maria,2025-10-04,2025-10-11,1428.17,4501.31,Delivered
+SHP0476,West Brad,Knoxshire,2026-02-19,2026-02-19,1455.52,4177.57,Delivered
+SHP0477,Port David,Ericbury,2025-05-06,2025-05-08,1152.62,3349.02,Delivered
+SHP0478,New Saraburgh,Brownberg,2025-02-22,2025-02-28,667.47,2858.99,Delivered
+SHP0479,Wangmouth,Port Andrea,2025-03-29,2025-04-05,758.38,338.8,Delivered
+SHP0480,Port Dustinhaven,Annfort,2025-03-10,2025-03-15,665.22,2444.98,Delivered
+SHP0481,Johntown,South Kathleenchester,2025-03-18,2025-03-18,1680.3,2856.92,Delivered
+SHP0482,West Emmahaven,Lake Edwardport,2025-04-14,2025-04-16,226.2,933.29,Delivered
+SHP0483,Janetfort,Thompsonview,2025-12-23,2025-12-28,397.89,668.75,Delivered
+SHP0484,East Bianca,Robertberg,2025-12-09,2025-12-14,1503.5,875.78,Delivered
+SHP0485,Mooremouth,Jeffreyshire,2025-04-09,2025-04-11,497.8,3594.46,In-Transit
+SHP0486,Lake Jenniferborough,Nicoleland,2025-08-05,2025-08-07,385.7,3353.48,Delivered
+SHP0487,New Marcusfurt,Wilsonfort,2025-03-05,2025-03-10,1589.66,4252.67,Delivered
+SHP0488,Lamland,East Stephanie,2025-12-24,2025-12-28,370.98,207.03,Delivered
+SHP0489,South Helen,Elizabethmouth,2025-07-13,2025-07-20,616.35,3992.12,In-Transit
+SHP0490,Samuelshire,North Christineside,2025-10-15,2025-10-22,1681.98,4647.33,Delivered
+SHP0491,New Alex,Port Nathanchester,2025-08-07,2025-08-14,1235.24,4386.45,Delivered
+SHP0492,Port Tara,Emilyport,2025-06-25,2025-06-27,1308.16,2015.3,Delivered
+SHP0493,New Cathyfort,South Laura,2025-03-03,2025-03-07,1203.61,4348.87,Delivered
+SHP0494,New Ericachester,Paulshire,2026-02-16,2026-02-20,392.01,1396.72,In-Transit
+SHP0495,New Cassandra,Owenbury,2025-09-18,2025-09-20,1104.75,4560.78,Delivered
+SHP0496,Lake Dana,Harrisberg,2025-04-14,2025-04-19,1497.36,3536.71,Delayed
+SHP0497,Port Kevin,North Juliemouth,2025-12-06,2025-12-07,934.86,4863.47,Delivered
+SHP0498,Lake Michelechester,Starkhaven,2025-04-01,2025-04-07,553.13,4690.09,Delivered
+SHP0499,Lake Christinaberg,New Gerald,2026-02-05,2026-02-06,1696.72,900.19,Delivered
+SHP0500,Millerborough,Andreaberg,2025-09-06,2025-09-09,977.83,4372.34,Delivered
